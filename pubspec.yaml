@@ -1,0 +1,26 @@
+name: tailor_manager
+description: A local-only tailoring manager app (SQLite)
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.18.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  sqflite: ^2.2.0
+  path_provider: ^2.0.14
+  image_picker: ^0.8.7+5
+  permission_handler: ^10.4.0
+  csv: ^5.1.1
+  share_plus: ^6.3.0
+  intl: ^0.18.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
